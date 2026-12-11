@@ -2,7 +2,7 @@
 - 👀 I’m interested in AI
 - 🌱 I’m currently Building
 - 💞️ I’m looking to collaborate
-- 📫 How to reach me https://twitter.com/santolabs
+- 📫 How to reach me https://twitter.com/map4software
 - https://www.linkedin.com/in/chrisenunez/
 
 <!---
